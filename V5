@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Mm2-AimBot561/Update-v2/refs/heads/main/Hello"))()
